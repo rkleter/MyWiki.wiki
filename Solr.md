@@ -1,4 +1,3 @@
-
 ## Useful Links
 
 * http://lucidworks.lucidimagination.com/display/solr/Apache+Solr+Reference+Guide
@@ -8,4 +7,5 @@
 
 ## Query Parser Ideas
 
-* edismax
+* Use Standard Query Parser for structured queries as it allows a more precise specification
+* 
