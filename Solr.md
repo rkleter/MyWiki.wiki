@@ -5,6 +5,7 @@
 * http://searchhub.org/dev/2012/10/10/solr-in-action-book-early-access/
 * http://www.lucenerevolution.org/2012/sessions-day-2
 * http://nolanlawson.com/2012/06/02/comparing-boost-methods-in-solr/
+* http://lucene.472066.n3.nabble.com/edismax-bq-ignore-tf-idf-td4016203.html
 
 ## Query Parser Ideas
 
