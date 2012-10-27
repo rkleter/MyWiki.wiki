@@ -9,5 +9,5 @@
 
 ## Query Parser Ideas
 
-* Use Standard Query Parser for structured queries as it allows a more precise specification
-* 
+* Use Standard Query Parser for structured queries as it allows a more precise specification?
+* Multiple boost function parameters: http://localhost:8983/solr/collection1/select?defType=edismax&wt=json&indent=true&fl=*,score&debug=true&q=*:*&bf=if(tf(manu,belkin),5,0)&bf=if(tf(manu,apple),3,0)
