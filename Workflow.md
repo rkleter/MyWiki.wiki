@@ -1,1 +1,0 @@
-http://www.slideshare.net/krisverlaenen/streamline-your-business-processes-and-enhance-productivity-by-using-jbpm
